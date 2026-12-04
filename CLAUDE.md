@@ -6,7 +6,7 @@
 - **비전**: "Таны Солонгос амьдралын хөтөч" (당신의 한국 생활 가이드)
 - **도메인**: koreamongol.com
 - **기술 스택**: Next.js 15+ (App Router), TailwindCSS v4, Neon PostgreSQL (Drizzle ORM), shadcn/ui, Zustand
-- **배포**: Vercel (함수 리전: icn1)
+- **배포**: Vercel (함수 리전: icn1) — **main에 푸시하면 자동 배포**된다
 - **env 원본은 Infisical** (자체 호스팅, **GBs Projects 조직** — 개인 Vercel 배포분) — 로컬 `.env`는 복사본, Vercel env는 prod 자동싱크. 세부는 `docs/env-secrets.md` + 공통 문서 `C:\workspace\bloomingheart_next\docs\infisical-사용법.md`
 - **타겟**: 한국 체류 몽골인 (E-9 노동자, D-2/D-4 유학생, 예비 이주자)
 - **언어**: 몽골어 (키릴 문자) 단일 언어. 다국어(i18n) 없음
